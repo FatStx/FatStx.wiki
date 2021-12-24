@@ -10,5 +10,5 @@
 * STX Stacking Rewards
 * Trade (one coin for another)
 
-NOTES: No buy and sell since those imply fiat, just Trade, Send, Receive and the various other types of incoming and outgoing coins
+NOTES: No buy and sell for blockchain transactions since those imply fiat, just Trade, Send, Receive and the various other types of incoming and outgoing coins
 
