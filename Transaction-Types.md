@@ -8,6 +8,7 @@
 * CC Mining Rewards (Pool)
 * CC Stacking Rewards
 * STX Stacking Rewards
-* Sell
-* Purchase
-?? Some tax sites do a type of "Trade" from one coin to another in single transaction row with info for both coins
+* Trade (one coin for another)
+
+NOTES: No buy and sell since those imply fiat, just Trade, Send, Receive and the various other types of incoming and outgoing coins
+
