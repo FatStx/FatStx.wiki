@@ -1,2 +1,2 @@
-[[Main Transaction Object Structure]]
-[[Transaction Types]]
+* [[Main Transaction Object Structure]]
+* [[Transaction Types]]
