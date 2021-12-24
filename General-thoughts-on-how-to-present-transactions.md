@@ -39,8 +39,8 @@
   * Incoming is probably not a taxable transaction, just represents an acquisition for which you have to calculate the basis for future disposal
   * Outgoing is probably taxable as capital gain/loss for difference between FMV and the basis of the coin you swapped out.
   * Unlike a DEX swap, the IN and OUT likely won't be in the same transaction
-* Self Transfer from exchange or other wallet
-  * IN: one asset from a wallet
+* Self Transfer to or from exchange or other wallet
+  * IN or OUT: one asset to or from a wallet
   * Probably not a taxable transaction
 * Return of STX from Arkadiko vault
   * IN: one asset from smart contract
@@ -59,9 +59,20 @@
 * Give gift
 * Pay for non-chain goods or service 
 * DIKO committed to governance vote
+* Stake DIKO
+* Stake LP tokens
 * Swap of one or more coins/NFTs for an NFT
 * Receive LP token for providing liquidity.
+* Provide Liquidity to swap pool
+  * OUT: Two coins from wallet
+  * IN: LP tokens
+  * The coins which go out probably represent a disposal/sale of the coins, so possible cap gain or loss
+  * The LP tokens aren't taxable at the time, but their basis will be the FMV at the time. It is difficult to get a historical value for an LP token so it may have to be valued at the FMV of the coins which were put into the pool.
 * Return of coins which were put into swap pool
- It is difficult to get a historical value for an LP token so it would have to be valued at the FMV of the coins which were put into the pool.
-
-
+  * IN: Two coins
+  * OUT: LP tokens
+  * The LP tokens probably represent a sale/disposal at the FMV of the coins received
+  * The coins probably aren't taxable at the time but their basis will be FMV at the time.
+* Spend Transaction fees on various smart contract functions
+  * OUT: Transaction Fee
+  * It might represent an expense, but tax treatment will depend on several factors
