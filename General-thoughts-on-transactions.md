@@ -71,8 +71,8 @@
 * Return of coins which were put into swap pool
   * IN: Two coins
   * OUT: LP tokens
-  * The LP tokens probably represent a sale/disposal at the FMV of the coins received
-  * The coins probably aren't taxable at the time but their basis will be FMV at the time.
+  * The LP tokens probably represent a sale/disposal at the FMV of the coins received. 
+  * The coins probably aren't taxable at the time but their basis will be FMV at the time. NOTE: If the transaction fees received by the pool can be reasonably separated from the coins returned that don't represent the transaction fees, those probably should be treated as income. That is generally going to not be possible though.
 * Spend Transaction fees on various smart contract functions
   * OUT: Transaction Fee
   * It might represent an expense, but tax treatment will depend on several factors
