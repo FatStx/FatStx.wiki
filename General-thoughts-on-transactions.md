@@ -105,6 +105,7 @@
   * IN: LP tokens
   * Outgoing Probably taxable as capital gain/loss for difference between FMV and the basis of the two coins
   * The LP tokens aren't taxable at the time, but their basis will be the FMV at the time. It is difficult to get a historical value for an LP token so it may have to be valued at the FMV of the coins which were put into the pool.
+  * A question/challenge on how we output this. There will be two coins going OUT and one (LP token) coming in. Standard format only allows one coin per row going out, which is fine, except valuation of the LP token needs to be based on both coins, which will be hard for end user to derive with the LP token only on a row with one of the coins going OUT.
 * Remove liquidity from swap pool
   * IN: Two coins
   * OUT: LP tokens
