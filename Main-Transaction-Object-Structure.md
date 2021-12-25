@@ -1,4 +1,3 @@
-Initially targeting support for: STX, MIA, NYC, DIKO, USDA, STSW, xBTC. More research needed on NFTs
 * burnDate: an iso format datetime, taken from Stacks API results.tx.burn_block_time_iso
 * inAmount: Amount of coin going into the wallet
 * inSymbol: ticker symbol of coin going into wallet
