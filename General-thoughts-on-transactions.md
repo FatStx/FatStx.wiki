@@ -91,8 +91,9 @@
   * OUT: LP Tokens
   * Probably not a taxable transaction
 * Unstake LP tokens
-  * IN: LP Tokens
-  * Probably not a taxable transaction
+  * IN: LP Tokens. Also will get any DIKO staking rewards outstanding
+  * LP tokens Probably not a taxable transaction
+  * DIKO rewards probably represent regular income at FMV of DIKO. Technically the DIKO is income as of when it was claimable, but since the DIKO rewards increment constantly, that would be impossible to calculate.
 * Swap of one or more coins/NFTs for an NFT
   * OUT: one or more assets or NFTs, from either a wallet or a smart contract
   * IN: the NFT
