@@ -81,13 +81,12 @@
   * OUT: DIKO from a wallet
   * IN: stDIKO
   * Outgoing Probably taxable as capital gain/loss for difference between FMV and the basis of the DIKO
-  * Outgoing FMV probably also an expense.
-  * Incoming not taxable, but basis of the stDIKO is probably the FMV of the DIKO that went out
+  * Incoming probably not taxable, but basis of the stDIKO is probably the FMV of the DIKO that went out
 * Unstake DIKO
   * IN: DIKO from a wallet
   * OUT: stDIKO
   * Outgoing Probably taxable as capital gain/loss for difference between FMV and the basis of the stDIKO
-  * Incoming not taxable, but basis of the DIKO is probably the FMV of the stDIKO that went out.
+  * Incoming not taxable, but basis of the DIKO is probably the FMV of DIKO at the time
 * Stake LP tokens
   * OUT: LP Tokens
   * Probably not a taxable transaction
@@ -104,13 +103,9 @@
   * OUT: Two coins from wallet
   * IN: LP tokens
   * Outgoing Probably taxable as capital gain/loss for difference between FMV and the basis of the two coins
-  * Outgoing probably represents an expense, though
   * The LP tokens aren't taxable at the time, but their basis will be the FMV at the time. It is difficult to get a historical value for an LP token so it may have to be valued at the FMV of the coins which were put into the pool.
-* Return of coins which were put into swap pool
+* Remove liquidity from swap pool
   * IN: Two coins
   * OUT: LP tokens
-  * The LP tokens probably represent a sale/disposal at the FMV of the coins received. 
-  * The coins probably aren't taxable at the time but their basis will be FMV at the time. NOTE: If the transaction fees received by the pool can be reasonably separated from the coins returned that don't represent the transaction fees, those probably should be treated as income. That is generally going to not be possible though.
-* Spend Transaction fees on various smart contract functions
-  * OUT: Transaction Fee
-  * It might represent an expense, but tax treatment will depend on several factors
+  * The LP tokens probably taxable as capital gain/loss for difference between FMV and the basis of the two coins. FMV is probably the value of the two coins at this time.
+  * The coins probably aren't taxable at the time but their basis will be FMV at the time. NOTE: If the transaction fees received by the pool can be reasonably separated from the coins returned that don't represent the transaction fees, those probably should be treated as income. That is generally going to not be possible though. Effectively you will pay capital gain/loss on the transaction fees when you calculate the gain/loss on the LP tokens.
