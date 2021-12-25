@@ -1,4 +1,5 @@
+* [[General Notes]]
+* [[General thoughts on transactions]]
 * [[Main Transaction Object Structure]]
 * [[Transaction Types]]
-* [[General thoughts on transactions]]
 * [[Crypto Tax Package Custom Uploads]]
