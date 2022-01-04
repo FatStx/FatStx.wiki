@@ -4,16 +4,13 @@
 * Receive NFT
 * Trade Coin
 * Trade NFT
-* Xactn Fee
+* XFee Only
 * STX Mining Rewards
 * CC Mining
-* CC Mining (Pool)
 * CC Mining Rewards
-* CC Mining Rewards (Pool)
+* CC Stacking
 * CC Stacking Rewards
-* STX Stacking Rewards
+* STX Stacking Rewards (this is BTC and usually happens in pools so won't worry about this at first)
 
-
-
-NOTES: No buy and sell for blockchain transactions since those imply fiat, just Trade, Send, Receive and the various other types of incoming and outgoing coins
+NOTES: No buy and sell for blockchain transactions since those imply fiat, just Trade, Send, Receive and the various other types of incoming and outgoing
 
