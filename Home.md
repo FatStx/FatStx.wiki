@@ -3,3 +3,4 @@
 * [[Main Transaction Object Structure]]
 * [[Transaction Types]]
 * [[Crypto Tax Package Custom Uploads]]
+* [[Transaction Type Details]]
