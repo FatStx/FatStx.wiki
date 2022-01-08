@@ -17,6 +17,7 @@ The Stacking "back end" consists of two basic functions, which can be called fro
   * Step 1 above should call `await processAllXactnWithTransfersApiPages(walletId)` from this file
 * https://github.com/StacksBoard/StacksBoard/blob/dbd83513548e550871e9cd00a3e4c282d776b824/src/bl/convertstackingjsontooutputarray.js
 ### City Arrays
-* https://github.com/StacksBoard/StacksBoard/tree/main/src/bo/cityarrays
+* Located at https://github.com/StacksBoard/StacksBoard/tree/main/src/bo/cityarrays
 * These are used only internally by the two files mentioned above
+* There is one for each city. When one is added, it needs to be added to the if statement in the getStackingListArray method in convertstackingjsontooutputarray.js
 * From time to time they should be updated to hardcode past dates (reduces API calls) or add future cycles
